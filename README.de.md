@@ -13,7 +13,12 @@
 
 SkillRaf bündelt 1.056 quelloffene Agent-Skills. Im Katalog kannst du Beschreibungen und Dateien lesen, den Installationsbefehl kopieren oder ein ZIP-Archiv herunterladen.
 
-**[Katalog öffnen](https://yselimygt.github.io/skillraf/de/)** · [Quellen und Lizenzen](https://yselimygt.github.io/skillraf/de/quellen/)
+**Katalog öffnen**
+
+- [yselimygt.github.io/skillraf](https://yselimygt.github.io/skillraf/de/) · GitHub Pages
+- [www.skillraf.com](https://www.skillraf.com/de/) · demnächst
+
+[Quellen und Lizenzen](https://yselimygt.github.io/skillraf/de/quellen/)
 
 ## Skills mit deinem Agenten finden
 

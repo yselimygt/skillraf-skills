@@ -13,7 +13,12 @@
 
 SkillRaf, 1.056 açık kaynak agent skill’ini bir araya getirir. Katalogda her paketin açıklamasını ve dosyalarını inceleyebilir, kurulum komutunu kopyalayabilir veya ZIP dosyasını indirebilirsin.
 
-**[Kataloğu aç](https://yselimygt.github.io/skillraf/)** · [Kaynaklar ve lisanslar](https://yselimygt.github.io/skillraf/kaynaklar/)
+**Kataloğu aç**
+
+- [yselimygt.github.io/skillraf](https://yselimygt.github.io/skillraf/) · GitHub Pages
+- [www.skillraf.com](https://www.skillraf.com/) · yakında
+
+[Kaynaklar ve lisanslar](https://yselimygt.github.io/skillraf/kaynaklar/)
 
 ## Agent’ınla skill ara
 

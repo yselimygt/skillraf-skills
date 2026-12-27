@@ -13,7 +13,12 @@
 
 SkillRaf brings together 1,056 open-source agent skills. Browse descriptions and files, copy an installation command, or download a ZIP archive.
 
-**[Browse the catalog](https://yselimygt.github.io/skillraf/en/)** · [Sources and licenses](https://yselimygt.github.io/skillraf/en/sources/)
+**Browse the catalog**
+
+- [yselimygt.github.io/skillraf](https://yselimygt.github.io/skillraf/en/) · GitHub Pages
+- [www.skillraf.com](https://www.skillraf.com/en/) · coming soon
+
+[Sources and licenses](https://yselimygt.github.io/skillraf/en/sources/)
 
 ## Find skills with your agent
 
