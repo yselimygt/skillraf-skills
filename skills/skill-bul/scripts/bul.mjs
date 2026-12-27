@@ -3,7 +3,7 @@
 // Tek ağ isteği aşağıdaki listeyi indirir; arama sözcükleri gönderilmez.
 import { ara, sozcukDizini } from './arama.mjs';
 
-const SITE = 'https://yselimygt.github.io/viperadev-skills/';
+const SITE = 'https://yselimygt.github.io/skillraf/';
 const LISTE = process.env.SKILL_BUL_LISTE || `${SITE}katalog.json`;
 const AGENTLAR = ['claude-code', 'codex', 'cursor', 'gemini-cli', 'github-copilot'];
 const M = {

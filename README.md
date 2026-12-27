@@ -1,19 +1,34 @@
-# SkillRaf
+**Türkçe** · [English](README.en.md) · [Deutsch](README.de.md)
 
-[Türkçe](https://yselimygt.github.io/viperadev-skills/) · [English](https://yselimygt.github.io/viperadev-skills/en/) · [Deutsch](https://yselimygt.github.io/viperadev-skills/de/)
+<p align="center">
+  <a href="https://yselimygt.github.io/skillraf/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/skillraf.svg">
+      <img src="assets/skillraf-light.svg" alt="SkillRaf" width="320">
+    </picture>
+  </a>
+</p>
 
-Bu depo SkillRaf kataloğundaki agent skill’lerini ve katalogda arama yapan `skill-bul` paketini içerir.
+# Agent’ına yeni yetenekler kazandır
+
+SkillRaf, 1.056 açık kaynak agent skill’ini bir araya getirir. Katalogda her paketin açıklamasını ve dosyalarını inceleyebilir, kurulum komutunu kopyalayabilir veya ZIP dosyasını indirebilirsin.
+
+**[Kataloğu aç](https://yselimygt.github.io/skillraf/)** · [Kaynaklar ve lisanslar](https://yselimygt.github.io/skillraf/kaynaklar/)
+
+## Agent’ınla skill ara
 
 ```sh
 npx skills add yselimygt/skillraf-skills --skill skill-bul
 ```
 
-Tek bir skill kurmak için klasör adını kullanın. Örneğin sunum hazırlamak için
+Kurulumdan sonra agent’ına “Sunum hazırlamak için bir skill bul” yaz. [skill-bul](skills/skill-bul/SKILL.md) kataloğu bilgisayarında arar ve kurulumdan önce onayını ister.
+
+## Doğrudan kurulum
+
+PowerPoint sunumları için [pptx](skills/pptx/SKILL.md) paketini doğrudan kurabilirsin.
 
 ```sh
 npx skills add yselimygt/skillraf-skills --skill pptx
 ```
 
-Kurulumdan önce dosyaları ve betikleri inceleyin. Her paketin kendi lisansı geçerlidir. [Özgün kaynaklar ve lisanslar](https://yselimygt.github.io/viperadev-skills/kaynaklar/)
-
-Each skill is distributed under its own license. Review the files and scripts before installing.
+Her paketin kendi lisansı geçerlidir. Kurulumdan önce dosyaları ve özellikle betikleri incele.

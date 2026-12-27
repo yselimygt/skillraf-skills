@@ -4,7 +4,7 @@ description: SkillRaf kütüphanesinde ihtiyaca uygun agent skill'i arar, Türk�
 license: MIT
 metadata:
   author: ViperaDev
-  site: https://yselimygt.github.io/viperadev-skills/
+  site: https://yselimygt.github.io/skillraf/
 ---
 
 # Skill Bul
@@ -25,7 +25,7 @@ node "<skill klasörü>/scripts/bul.mjs" "sunum hazırlamak"
 
 Arama için Node.js 18, kurulum komutu için Node.js 22.20 veya üstü gerekir. Betik yalnızca kütüphanenin herkese açık listesini indirir. Arama bu bilgisayarda yapılır, kullanıcının yazdığı hiçbir yere gönderilmez.
 
-Node.js yoksa ya da betik çalışmazsa https://yselimygt.github.io/viperadev-skills/liste.txt dosyasını oku ve uygun olanı oradan seç.
+Node.js yoksa ya da betik çalışmazsa https://yselimygt.github.io/skillraf/liste.txt dosyasını oku ve uygun olanı oradan seç.
 
 Sonuç çıkmazsa bir kez daha, işin türünü anlatan başka sözcüklerle ara ("yatırımcı sunumu" yerine "slayt"). Yine çıkmazsa uygun bir skill bulamadığını açıkça söyle ve kurulum yapma. İstenirse `npx skills find <sözcük>` ile daha geniş ve seçilmemiş bir dizinde aranabilir.
 
