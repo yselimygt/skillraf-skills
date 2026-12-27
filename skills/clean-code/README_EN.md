@@ -1,0 +1,3 @@
+# Clean Code Skill
+
+Pragmatic coding standards - concise, direct, no over-engineering, no unnecessary comments

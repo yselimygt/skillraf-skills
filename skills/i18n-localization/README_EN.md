@@ -1,0 +1,3 @@
+# İ18n Localization Skill
+
+Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support.

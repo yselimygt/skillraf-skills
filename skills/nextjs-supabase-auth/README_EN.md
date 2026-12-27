@@ -1,0 +1,3 @@
+# Nextjs Supabase Auth Skill
+
+"Expert integration of Supabase Auth with Next.js App Router Use when: supabase auth next, authentication next.js, login supabase, auth middleware, protected route."

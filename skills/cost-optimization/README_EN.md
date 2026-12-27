@@ -1,0 +1,3 @@
+# Cost Optimization Skill
+
+Optimize cloud costs through resource rightsizing, tagging strategies, reserved instances, and spending analysis. Use when reducing cloud expenses, analyzing infrastructure costs, or implementing cost governance policies.
