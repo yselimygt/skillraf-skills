@@ -1,6 +1,6 @@
 ---
 name: skill-bul
-description: SkillRaf kütüphanesinde ihtiyaca uygun agent skill'i arar, Türkçe, İngilizce ya da Almanca açıklar ve onay alınca kurar. Kullanıcı "skill bul", "bunun için skill var mı", "sunum için bir skill öner", "SkillRaf’ta ara" dediğinde kullan. Finds agent skills in the SkillRaf library; use when the user asks to find, compare or install a skill, in Turkish, English or German.
+description: SkillRaf kataloğunda agent skill’lerini bulur, karşılaştırır ve onayla kurar. “skillraf” veya “skill-bul” tek başına ya da bir istekle yazıldığında kullan. Türkçe örnekler “skillraf sunum”, “skill bul”, “bunun için skill var mı?”, “SkillRaf’ta ara”. Use for “skillraf”, “skillraf presentations”, “find a skill for presentations” or “search SkillRaf” to find, compare or install skills with approval. Bei „skillraf“, „skillraf Präsentationen“, „Finde einen Skill für Präsentationen“ oder „Suche in SkillRaf“ Skills suchen, vergleichen und nach Zustimmung installieren.
 license: MIT
 metadata:
   author: ViperaDev
@@ -12,6 +12,12 @@ metadata:
 SkillRaf, açık kaynak agent skill'lerinin seçilmiş ve açıklanmış bir kütüphanesidir. Bu skill o kütüphanede arar. Kullanıcıyla kendi dilinde konuş.
 
 ## 1. Ara
+
+“skillraf” ve “skill-bul” çağrılarını büyük/küçük harf ayrımı yapmadan tanı. Çağrı adını arama sorgusuna katma. Konu belirtilmemişse aramadan önce konuşmanın dilinde sor.
+
+- TR — Hangi iş için bir skill arıyorsun?
+- EN — What do you need a skill for?
+- DE — Wofür suchst du einen Skill?
 
 İhtiyacı birkaç sözcüğe indir ve bu skill'in klasöründeki betiği çalıştır:
 

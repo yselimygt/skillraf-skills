@@ -26,7 +26,7 @@ SkillRaf bündelt 1.056 quelloffene Agent-Skills. Im Katalog kannst du Beschreib
 npx skills add yselimygt/skillraf-skills --skill skill-bul
 ```
 
-Bitte deinen Agenten nach der Installation etwa „Finde einen Skill für Präsentationen“. [skill-bul](skills/skill-bul/SKILL.md) durchsucht den Katalog lokal und fragt vor der Installation nach deiner Zustimmung.
+Wenn du nur `skillraf` eingibst, fragt dein Agent, was du suchst. Du kannst auch direkt `skillraf Präsentationen` oder `Finde einen Skill für Präsentationen` eingeben. [skill-bul](skills/skill-bul/SKILL.md) durchsucht den Katalog lokal und fragt vor der Installation nach deiner Zustimmung.
 
 ## Direkte Installation
 

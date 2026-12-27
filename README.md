@@ -26,7 +26,7 @@ SkillRaf, 1.056 açık kaynak agent skill’ini bir araya getirir. Katalogda her
 npx skills add yselimygt/skillraf-skills --skill skill-bul
 ```
 
-Kurulumdan sonra agent’ına “Sunum hazırlamak için bir skill bul” yaz. [skill-bul](skills/skill-bul/SKILL.md) kataloğu bilgisayarında arar ve kurulumdan önce onayını ister.
+Yalnızca `skillraf` yazarsan agent ne aradığını sorar. Doğrudan `skillraf sunum` veya `Sunum için skill bul` da yazabilirsin. [skill-bul](skills/skill-bul/SKILL.md) kataloğu bilgisayarında arar ve kurulumdan önce onayını ister.
 
 ## Doğrudan kurulum
 

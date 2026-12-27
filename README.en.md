@@ -26,7 +26,7 @@ SkillRaf brings together 1,056 open-source agent skills. Browse descriptions and
 npx skills add yselimygt/skillraf-skills --skill skill-bul
 ```
 
-After installation, ask your agent to “Find a skill for creating presentations.” [skill-bul](skills/skill-bul/SKILL.md) searches the catalog locally and asks for confirmation before installation.
+Type `skillraf` and your agent will ask what you need. You can also type `skillraf presentations` or `Find a skill for presentations`. [skill-bul](skills/skill-bul/SKILL.md) searches the catalog locally and asks for confirmation before installation.
 
 ## Direct installation
 
