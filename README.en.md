@@ -11,7 +11,7 @@
 
 # Give your agent new skills
 
-SkillRaf brings together 1,056 open-source agent skills. Browse descriptions and files, copy an installation command, or download a ZIP archive.
+SkillRaf brings together 2,313 open-source agent skills. Browse descriptions and files, copy an installation command, or download a ZIP archive.
 
 **Browse the catalog**
 

@@ -11,7 +11,7 @@
 
 # Neue Fähigkeiten für deinen Agenten
 
-SkillRaf bündelt 1.056 quelloffene Agent-Skills. Im Katalog kannst du Beschreibungen und Dateien lesen, den Installationsbefehl kopieren oder ein ZIP-Archiv herunterladen.
+SkillRaf bündelt 2.313 quelloffene Agent-Skills. Im Katalog kannst du Beschreibungen und Dateien lesen, den Installationsbefehl kopieren oder ein ZIP-Archiv herunterladen.
 
 **Katalog öffnen**
 

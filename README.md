@@ -11,7 +11,7 @@
 
 # Agent’ına yeni yetenekler kazandır
 
-SkillRaf, 1.056 açık kaynak agent skill’ini bir araya getirir. Katalogda her paketin açıklamasını ve dosyalarını inceleyebilir, kurulum komutunu kopyalayabilir veya ZIP dosyasını indirebilirsin.
+SkillRaf, 2.313 açık kaynak agent skill’ini bir araya getirir. Katalogda her paketin açıklamasını ve dosyalarını inceleyebilir, kurulum komutunu kopyalayabilir veya ZIP dosyasını indirebilirsin.
 
 **Kataloğu aç**
 
